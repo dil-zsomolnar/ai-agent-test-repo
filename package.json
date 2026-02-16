@@ -1,0 +1,13 @@
+{
+  "name": "ai-agent-test-repo",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "echo 'lint: ok'",
+    "typecheck": "npx tsc --noEmit",
+    "test": "node --test src/**/*.test.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "~5.6.0"
+  }
+}
